@@ -1,0 +1,205 @@
+# ============================================================
+# Gi-Net Custom DNS Blocklist
+# Description : Advertising, Tracking, Suspicious Redirects
+#               and unwanted third-party domains
+# Format      : 0.0.0.0 domain.com
+# ============================================================
+
+
+# ============================================================
+# 1. SUSPICIOUS REDIRECT / POPUP DOMAINS
+# Domains observed during suspicious redirects or popup activity
+# ============================================================
+
+0.0.0.0 su.wheeshtnitch.qpon
+0.0.0.0 kantiannogg.com
+0.0.0.0 savantwaxwing.cyou
+0.0.0.0 riley.ydc1wes.me
+0.0.0.0 vsyshost.ydc1wes.me
+0.0.0.0 hdts.ydc1wes.me
+0.0.0.0 mishai.ydc1wes.me
+0.0.0.0 adangle.online
+0.0.0.0 spix.adangle.online
+0.0.0.0 cvt-s1.adangle.online
+0.0.0.0 b-i.spix.adangle.online
+0.0.0.0 agl111.pro
+0.0.0.0 zw.kantiannogg.com
+0.0.0.0 vinnyvower.cfd
+0.0.0.0 rushloiters.qpon
+0.0.0.0 ccm.spewersinekialee.cfd
+0.0.0.0 makercravo.cfd
+0.0.0.0 ch.wristedblazes.rest
+0.0.0.0 dyeingsprelaw.cfd
+0.0.0.0 kx.bawkeatresy.qpon
+0.0.0.0 plenist.banlieuopiningpangene.cyou
+0.0.0.0 uh.savantwaxwing.cyou
+0.0.0.0 nx.lawedfractur.qpon
+0.0.0.0 nowhit.deposallowsingobloquy.cyou
+0.0.0.0 umberandorchid.space
+0.0.0.0 oa.ophionborish.cfd
+0.0.0.0 puts.misaimsbummalonutpick.cyou
+0.0.0.0 swidge.mistrysurgedcocomat.cyou
+0.0.0.0 vp.preceptwanion.rest
+0.0.0.0 worncalmy.cfd
+0.0.0.0 bratland.site
+0.0.0.0 luugy.com
+0.0.0.0 llvpn.com
+0.0.0.0 petalandpost.space
+0.0.0.0 imb.rest
+0.0.0.0 createlouisville.org
+0.0.0.0 interlinecustomroofingllc.com
+0.0.0.0 stellarconductornexus.com
+0.0.0.0 cuw8fyf19pz7k.nieb57le3rfut6.cfd
+0.0.0.0 ob.crucilysphalm.rest
+0.0.0.0 cy.hackeempangara.com
+0.0.0.0 track.seenproof.com
+0.0.0.0 e.dtscout.com
+0.0.0.0 t.dtscout.com
+0.0.0.0 cubbi.ydc1wes.me
+0.0.0.0 wj.shunsthulia.com
+
+
+# ============================================================
+# 2. GOOGLE ADVERTISING DOMAINS
+# Google advertising and ad-delivery infrastructure
+# ============================================================
+
+0.0.0.0 googleadservices.com
+0.0.0.0 adservice.google.com
+0.0.0.0 doubleclick.net
+0.0.0.0 googleads.g.doubleclick.net
+0.0.0.0 static.doubleclick.net
+0.0.0.0 googlesyndication.com
+
+
+# ============================================================
+# 3. ADVERTISING NETWORKS
+# Third-party advertising and ad exchange networks
+# ============================================================
+
+0.0.0.0 adnxs.com
+0.0.0.0 amazon-adsystem.com
+0.0.0.0 ads.yahoo.com
+0.0.0.0 taboola.com
+0.0.0.0 outbrain.com
+0.0.0.0 criteo.com
+0.0.0.0 criteo.net
+0.0.0.0 pubmatic.com
+0.0.0.0 rubiconproject.com
+0.0.0.0 openx.net
+0.0.0.0 smartadserver.com
+0.0.0.0 adform.net
+0.0.0.0 zedo.com
+0.0.0.0 rapidadexchange.com
+0.0.0.0 z-m-static.xx.fbcdn.net
+
+
+# ============================================================
+# 4. POP-UP / POP-UNDER ADVERTISING
+# Advertising networks commonly associated with popups
+# and aggressive advertising formats
+# ============================================================
+
+0.0.0.0 popads.net
+0.0.0.0 popcash.net
+0.0.0.0 propellerads.com
+0.0.0.0 onclickads.net
+0.0.0.0 exoclick.com
+0.0.0.0 juicyads.com
+0.0.0.0 trafficjunky.net
+0.0.0.0 mgid.com
+0.0.0.0 revcontent.com
+
+
+# ============================================================
+# 5. ANALYTICS / TRACKING DOMAINS
+# Website analytics, visitor tracking and measurement
+# ============================================================
+
+0.0.0.0 google-analytics.com
+0.0.0.0 googleads.g.doubleclick.net
+0.0.0.0 www.google-analytics.com
+0.0.0.0 googletagmanager.com
+0.0.0.0 www.googletagmanager.com
+0.0.0.0 scorecardresearch.com
+0.0.0.0 sharethis.com
+0.0.0.0 platform-api.sharethis.com
+0.0.0.0 count-server.sharethis.com
+0.0.0.0 platform-cdn.sharethis.com
+0.0.0.0 l.sharethis.com
+0.0.0.0 buttons-config.sharethis.com
+0.0.0.0 s10.histats.com
+0.0.0.0 s4.histats.com
+0.0.0.0 cloudflareinsights.com
+0.0.0.0 static.cloudflareinsights.com
+0.0.0.0 p.mrktmtrcs.net
+0.0.0.0 a.mrktmtrcs.net
+0.0.0.0 pixel.onaudience.com
+0.0.0.0 tags.crwdcntrl.net
+0.0.0.0 bcp.crwdcntrl.net
+0.0.0.0 usrpubtrck.com
+0.0.0.0 ajiotrk.vibconnect.in
+0.0.0.0 t.dtscdn.com
+0.0.0.0 soulxbulldog.rest
+
+
+# ============================================================
+# 6. VIDEO PLAYER / STREAMING INFRASTRUCTURE
+# Review carefully: blocking these may break video playback,
+# player authorization, media delivery or subtitles.
+# ============================================================
+#new player ads detect monitoring mode
+0.0.0.0 entitlements.jwplayer.com
+0.0.0.0 prd.jwpltx.com
+0.0.0.0 vid-src.top
+0.0.0.0 vidsrc.sh
+0.0.0.0 vidsrcme.vid-src.top
+0.0.0.0 data.vidsrc.sh
+0.0.0.0 vidapi.cloud
+0.0.0.0 cdn.show-sb.com
+0.0.0.0 cdn.cloudpiko.com
+0.0.0.0 acscdn.com
+
+#new player ads detect monitoring mode
+0.0.0.0 ssl.p.jwpcdn.com
+0.0.0.0 speedostream1.com
+
+
+# ============================================================
+# 7. IMAGE / CONTENT DELIVERY DOMAINS
+# Blocking these may prevent images or website content loading.
+# ============================================================
+
+0.0.0.0 i.ibb.co
+0.0.0.0 mena-img-cdn-lb.aws.playco.com
+0.0.0.0 img.hindilinks4u.to
+0.0.0.0 blog.reelgood.com
+0.0.0.0 static.nresystems.com
+
+
+# ============================================================
+# 8. OTHER OBSERVED THIRD-PARTY DOMAINS
+# Domains detected during WebView request monitoring.
+# Their exact purpose may require further investigation.
+# ============================================================
+
+0.0.0.0 kantiannogg.com
+0.0.0.0 amd-cdn-1.ffb7df5a878b59e42e257c042f54bed2.com
+0.0.0.0 cvt-s2.agl002.online
+0.0.0.0 rest.opensubtitles.org
+0.0.0.0 t.dtscdn.com
+
+
+
+# ============================================================
+# 9. SPECIFIC WEBSITE BLOCKS
+# These entries block the named websites or services entirely.
+# Enable only if intentionally required.
+# ============================================================
+
+0.0.0.0 www.myntra.com
+
+
+# ============================================================
+# END OF Gi-Net CUSTOM DNS BLOCKLIST
+# ============================================================

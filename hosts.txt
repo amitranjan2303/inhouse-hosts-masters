@@ -39,6 +39,7 @@
 0.0.0.0 smartadserver.com
 0.0.0.0 adform.net
 0.0.0.0 rapidadexchange.com
+
 # Analytics
 0.0.0.0 google-analytics.com
 0.0.0.0 www.google-analytics.com
@@ -134,7 +135,7 @@
 # 0.0.0.0 entitlements.jwplayer.com
 
 # Image hosting
-0.0.0.0 i.ibb.co
+#0.0.0.0 i.ibb.co
 
 # Video and content services
 0.0.0.0 mena-img-cdn-lb.aws.playco.com

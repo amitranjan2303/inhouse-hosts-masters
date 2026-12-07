@@ -120,17 +120,5 @@
 0.0.0.0 interlinecustomroofingllc.com
 0.0.0.0 cy.hackeempangara.com
 
-# JW Player-related services
-0.0.0.0 prd.jwpltx.com
 
-# Video ad and exchange infrastructure
-0.0.0.0 acscdn.com
-
-# Other domains detected around video playback
-0.0.0.0 amd-cdn-1.ffb7df5a878b59e42e257c042f54bed2.com
-0.0.0.0 cvt-s2.agl002.online
-
-# REVIEW ONLY - may be required for player functionality
-# 0.0.0.0 ssl.p.jwpcdn.com
-# 0.0.0.0 entitlements.jwplayer.com
 

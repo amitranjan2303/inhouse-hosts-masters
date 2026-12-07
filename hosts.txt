@@ -134,29 +134,3 @@
 # 0.0.0.0 ssl.p.jwpcdn.com
 # 0.0.0.0 entitlements.jwplayer.com
 
-# Image hosting
-#0.0.0.0 i.ibb.co
-
-# Video and content services
-0.0.0.0 mena-img-cdn-lb.aws.playco.com
-0.0.0.0 img.hindilinks4u.to
-0.0.0.0 blog.reelgood.com
-0.0.0.0 data.vidsrc.sh
-0.0.0.0 vidapi.cloud
-0.0.0.0 vidsrcme.vid-src.top
-0.0.0.0 cdn.show-sb.com
-0.0.0.0 cdn.cloudpiko.com
-0.0.0.0 rest.opensubtitles.org
-0.0.0.0 static.nresystems.com
-
-0.0.0.0 kantiannogg.com
-0.0.0.0 savantwaxwing.cyou
-0.0.0.0 luugy.com
-0.0.0.0 agl111.pro
-0.0.0.0 acscdn.com
-0.0.0.0 rapidadexchange.com
-0.0.0.0 usrpubtrck.com
-0.0.0.0 petalandpost.space
-0.0.0.0 tagivi.com
-0.0.0.0 stellarconductornexus.com
-0.0.0.0 vidapi.cloud
